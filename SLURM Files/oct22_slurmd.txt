@@ -1,0 +1,171 @@
+#RAN sudo grep "2026-10-22" /var/log/slurm/slurmd.log > ~/oct22_slurmd.txt to investigate 10/22/26 logs for /var/log/slurm/slurmd.log
+#Slurmd is compute node daemon and records node level activity, local errors, etc. 
+
+
+[2026-10-22T05:44:28.046] Launching batch job 1521 for UID 1004
+[2026-10-22T05:44:40.266] [1521.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T08:52:51.001] Launching batch job 1522 for UID 1004
+[2026-10-22T08:52:51.049] launch task StepId=1522.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:37508
+[2026-10-22T08:52:51.130] [1522.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T08:52:51.133] [1522.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:10:15.001] Launching batch job 1523 for UID 1004
+[2026-10-22T09:10:15.059] launch task StepId=1523.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:48016
+[2026-10-22T09:10:15.221] [1523.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:10:15.223] [1523.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:14:14.001] Launching batch job 1524 for UID 1004
+[2026-10-22T09:14:14.088] launch task StepId=1524.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:50958
+[2026-10-22T09:14:14.443] [1524.0] done with step
+[2026-10-22T09:14:14.445] [1524.batch] done with step
+[2026-10-22T09:16:24.001] Launching batch job 1525 for UID 1004
+[2026-10-22T09:16:24.056] launch task StepId=1525.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:59978
+[2026-10-22T09:16:24.206] [1525.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:16:24.210] [1525.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:19:22.001] Launching batch job 1526 for UID 1004
+[2026-10-22T09:19:22.039] launch task StepId=1526.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:41464
+[2026-10-22T09:19:33.146] [1526.0] done with step
+[2026-10-22T09:19:33.147] [1526.batch] done with step
+[2026-10-22T09:27:20.554] Launching batch job 1527 for UID 1004
+[2026-10-22T09:27:20.594] launch task StepId=1527.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:58152
+[2026-10-22T09:27:21.135] [1527.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:27:21.135] [1527.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:34:48.571] Launching batch job 1528 for UID 1004
+[2026-10-22T09:34:48.622] launch task StepId=1528.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:47724
+[2026-10-22T09:34:49.165] [1528.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:34:49.165] [1528.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:35:52.001] Launching batch job 1529 for UID 1004
+[2026-10-22T09:35:52.066] launch task StepId=1529.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:60768
+[2026-10-22T09:36:17.956] [1529.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:36:17.958] [1529.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:37:56.001] Launching batch job 1530 for UID 1004
+[2026-10-22T09:37:56.049] launch task StepId=1530.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:51966
+[2026-10-22T09:39:14.559] [1530.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:39:14.561] [1530.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:41:58.001] Launching batch job 1531 for UID 1004
+[2026-10-22T09:41:58.049] launch task StepId=1531.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:51250
+[2026-10-22T09:43:16.651] [1531.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:43:16.652] [1531.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T09:45:16.000] Launching batch job 1532 for UID 1004
+[2026-10-22T09:45:16.039] launch task StepId=1532.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:49660
+[2026-10-22T09:46:06.315] [1532.0] done with step
+[2026-10-22T09:46:06.316] [1532.batch] done with step
+[2026-10-22T09:58:05.612] Launching batch job 1533 for UID 1004
+[2026-10-22T09:58:05.654] launch task StepId=1533.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:38730
+[2026-10-22T09:58:27.701] [1533.0] done with step
+[2026-10-22T09:58:27.703] [1533.batch] done with step
+[2026-10-22T10:01:06.001] Launching batch job 1534 for UID 1004
+[2026-10-22T10:01:06.051] launch task StepId=1534.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:36492
+[2026-10-22T10:01:16.126] [1534.0] done with step
+[2026-10-22T10:01:16.129] [1534.batch] done with step
+[2026-10-22T10:05:14.001] Launching batch job 1535 for UID 1004
+[2026-10-22T10:05:14.054] launch task StepId=1535.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:35160
+[2026-10-22T10:05:16.602] [1535.0] done with step
+[2026-10-22T10:05:16.605] [1535.batch] done with step
+[2026-10-22T10:08:37.001] Launching batch job 1536 for UID 1004
+[2026-10-22T10:08:37.043] launch task StepId=1536.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:36930
+[2026-10-22T10:08:38.325] [1536.0] done with step
+[2026-10-22T10:08:38.329] [1536.batch] done with step
+[2026-10-22T10:42:28.001] Launching batch job 1537 for UID 1004
+[2026-10-22T10:42:28.050] launch task StepId=1537.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:56540
+[2026-10-22T10:42:50.340] [1537.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T10:42:50.341] [1537.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T11:02:14.001] Launching batch job 1538 for UID 1004
+[2026-10-22T11:02:14.034] launch task StepId=1538.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:38414
+[2026-10-22T11:02:36.386] [1538.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T11:02:36.387] [1538.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T11:11:13.795] Launching batch job 1539 for UID 1004
+[2026-10-22T11:11:13.848] launch task StepId=1539.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:60678
+[2026-10-22T11:11:37.244] [1539.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T11:11:37.245] [1539.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T11:21:26.003] [1517.batch] error: *** JOB 1517 ON zeus CANCELLED AT 2026-10-22T11:21:26 DUE TO TIME LIMIT ***
+[2026-10-22T11:21:27.021] [1517.batch] stepd_cleanup: done with step (rc[0x8f00]:Unknown error 36608, cleanup_rc[0x0]:No error)
+[2026-10-22T11:23:03.001] Launching batch job 1540 for UID 1004
+[2026-10-22T11:37:09.001] Launching batch job 1541 for UID 1004
+[2026-10-22T11:37:09.043] launch task StepId=1541.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:55430
+[2026-10-22T11:37:32.446] [1541.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T11:37:32.446] [1541.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T11:53:23.896] Launching batch job 1542 for UID 1004
+[2026-10-22T11:53:23.957] launch task StepId=1542.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:54474
+[2026-10-22T11:53:27.843] [1542.0] done with step
+[2026-10-22T11:53:27.846] [1542.batch] done with step
+[2026-10-22T12:08:49.938] Launching batch job 1543 for UID 1004
+[2026-10-22T12:08:49.968] launch task StepId=1543.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:52502
+[2026-10-22T12:09:13.575] [1543.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T12:09:13.576] [1543.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T12:28:56.993] Launching batch job 1544 for UID 1004
+[2026-10-22T12:28:57.028] launch task StepId=1544.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:48466
+[2026-10-22T12:28:58.001] [1544.0] done with step
+[2026-10-22T12:28:58.004] [1544.batch] done with step
+[2026-10-22T13:43:31.001] Launching batch job 1545 for UID 1004
+[2026-10-22T13:43:31.053] launch task StepId=1545.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:48868
+[2026-10-22T13:43:35.033] [1545.0] done with step
+[2026-10-22T13:43:35.035] [1545.batch] done with step
+[2026-10-22T14:04:01.266] Launching batch job 1546 for UID 1004
+[2026-10-22T14:04:01.310] launch task StepId=1546.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:36780
+[2026-10-22T14:04:19.853] [1546.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T14:04:19.854] [1546.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T14:12:03.063] error: slurm_receive_msg_and_forward: [[localhost]:45116] failed: Insane message length
+[2026-10-22T14:12:03.073] error: service_connection: slurm_receive_msg: Insane message length
+[2026-10-22T14:12:15.088] error: slurm_receive_msg_and_forward: [[localhost]:58554] failed: Zero Bytes were transmitted or received
+[2026-10-22T14:12:15.098] error: service_connection: slurm_receive_msg: Zero Bytes were transmitted or received
+[2026-10-22T14:12:27.105] error: slurm_receive_msg_and_forward: [[localhost]:51280] failed: Zero Bytes were transmitted or received
+[2026-10-22T14:12:27.115] error: service_connection: slurm_receive_msg: Zero Bytes were transmitted or received
+[2026-10-22T14:12:39.123] error: slurm_receive_msg_and_forward: [[localhost]:33472] failed: Zero Bytes were transmitted or received
+[2026-10-22T14:12:39.133] error: service_connection: slurm_receive_msg: Zero Bytes were transmitted or received
+[2026-10-22T14:12:51.141] error: slurm_receive_msg_and_forward: [[localhost]:32932] failed: Zero Bytes were transmitted or received
+[2026-10-22T14:12:51.151] error: service_connection: slurm_receive_msg: Zero Bytes were transmitted or received
+[2026-10-22T14:13:03.158] error: slurm_receive_msg_and_forward: [[localhost]:35856] failed: Zero Bytes were transmitted or received
+[2026-10-22T14:13:03.169] error: service_connection: slurm_receive_msg: Zero Bytes were transmitted or received
+[2026-10-22T14:13:48.207] error: slurm_receive_msg_and_forward: [[localhost]:32956] failed: Zero Bytes were transmitted or received
+[2026-10-22T14:13:48.217] error: service_connection: slurm_receive_msg: Zero Bytes were transmitted or received
+[2026-10-22T14:25:57.001] Launching batch job 1547 for UID 1004
+[2026-10-22T14:25:57.042] launch task StepId=1547.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:34740
+[2026-10-22T14:26:23.077] [1547.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T14:26:23.077] [1547.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T14:43:12.375] Launching batch job 1548 for UID 1004
+[2026-10-22T14:43:12.423] launch task StepId=1548.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:60534
+[2026-10-22T14:43:37.882] [1548.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T14:43:37.883] [1548.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T15:00:50.426] Launching batch job 1549 for UID 1004
+[2026-10-22T15:00:50.476] launch task StepId=1549.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:46720
+[2026-10-22T15:00:51.437] [1549.0] done with step
+[2026-10-22T15:00:51.440] [1549.batch] done with step
+[2026-10-22T15:14:41.001] Launching batch job 1550 for UID 1004
+[2026-10-22T15:14:41.038] launch task StepId=1550.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:51246
+[2026-10-22T15:15:11.888] [1550.0] done with step
+[2026-10-22T15:15:11.889] [1550.batch] done with step
+[2026-10-22T17:11:13.813] Launching batch job 1551 for UID 1004
+[2026-10-22T17:11:13.874] launch task StepId=1551.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:35532
+[2026-10-22T17:12:34.401] [1551.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T17:12:34.402] [1551.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T17:55:02.936] Launching batch job 1552 for UID 1004
+[2026-10-22T17:55:02.974] launch task StepId=1552.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:39620
+[2026-10-22T17:55:42.666] [1552.0] done with step
+[2026-10-22T17:55:42.668] [1552.batch] done with step
+[2026-10-22T18:14:55.990] Launching batch job 1553 for UID 1004
+[2026-10-22T18:14:56.039] launch task StepId=1553.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:60376
+[2026-10-22T18:15:00.115] [1553.0] done with step
+[2026-10-22T18:15:00.117] [1553.batch] done with step
+[2026-10-22T19:22:56.001] Launching batch job 1554 for UID 1004
+[2026-10-22T19:22:56.060] launch task StepId=1554.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:45628
+[2026-10-22T19:22:56.374] [1554.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T19:22:56.377] [1554.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T20:04:14.001] Launching batch job 1555 for UID 1004
+[2026-10-22T20:04:14.046] launch task StepId=1555.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:38968
+[2026-10-22T20:04:18.814] [1555.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T20:04:18.817] [1555.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T21:14:32.495] Launching batch job 1556 for UID 1004
+[2026-10-22T21:14:32.533] launch task StepId=1556.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:35742
+[2026-10-22T21:14:33.104] [1556.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T21:14:33.107] [1556.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T22:08:26.652] Launching batch job 1557 for UID 1004
+[2026-10-22T22:08:26.702] launch task StepId=1557.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:37732
+[2026-10-22T22:08:43.558] [1557.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T22:08:43.559] [1557.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T22:50:40.772] Launching batch job 1558 for UID 1004
+[2026-10-22T22:50:40.809] launch task StepId=1558.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:55452
+[2026-10-22T22:52:12.861] [1558.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T22:52:12.863] [1558.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T23:38:55.001] Launching batch job 1559 for UID 1004
+[2026-10-22T23:38:55.059] launch task StepId=1559.0 request from UID:1004 GID:1004 HOST:144.80.192.78 PORT:37074
+[2026-10-22T23:39:35.236] [1559.0] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)
+[2026-10-22T23:39:35.237] [1559.batch] stepd_cleanup: done with step (rc[0x100]:Unknown error 256, cleanup_rc[0x0]:No error)

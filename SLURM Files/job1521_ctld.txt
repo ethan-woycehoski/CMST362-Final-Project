@@ -1,0 +1,6 @@
+#RAN sudo grep "JobId=1521" /var/log/slurm/slurmctld.log > ~/job1521_ctld.txt
+
+[2026-10-22T05:44:27.978] _slurm_rpc_submit_batch_job: JobId=1521 InitPrio=1 usec=143
+[2026-10-22T05:44:28.000] sched: Allocate JobId=1521 NodeList=zeus #CPUs=8 Partition=gpu_queue
+[2026-10-22T05:44:40.258] _job_complete: JobId=1521 WEXITSTATUS 1
+[2026-10-22T05:44:40.258] _job_complete: JobId=1521 done

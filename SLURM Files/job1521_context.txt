@@ -1,0 +1,19 @@
+#RAN sudo grep -n -C 5 "JobId=1521" /var/log/slurm/slurmctld.log > ~/job1521_context.txt to investigate /var/log/slurm/slurmctld.log for job 1521
+# /var/log/slurm/slurmctld.log is log file for slurmctld, central management daemon which runs on head node and records job submission, resource allocations, errors, and daemon health
+
+
+
+6843-[2026-10-22T03:12:22.002] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6844-[2026-10-22T03:45:42.003] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6845-[2026-10-22T04:19:02.003] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6846-[2026-10-22T04:52:22.003] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6847-[2026-10-22T05:25:42.003] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6848:[2026-10-22T05:44:27.978] _slurm_rpc_submit_batch_job: JobId=1521 InitPrio=1 usec=143
+6849:[2026-10-22T05:44:28.000] sched: Allocate JobId=1521 NodeList=zeus #CPUs=8 Partition=gpu_queue
+6850:[2026-10-22T05:44:40.258] _job_complete: JobId=1521 WEXITSTATUS 1
+6851:[2026-10-22T05:44:40.258] _job_complete: JobId=1521 done
+6852-[2026-10-22T05:59:02.002] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6853-[2026-10-22T06:32:22.002] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6854-[2026-10-22T07:05:42.002] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6855-[2026-10-22T07:39:02.002] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
+6856-[2026-10-22T08:12:22.002] error: Node zeus appears to have a different slurm.conf than the slurmctld.  This could cause issues with communication and functionality.  Please review both files and make sure they are the same.  If this is expected ignore, and set DebugFlags=NO_CONF_HASH in your slurm.conf.
