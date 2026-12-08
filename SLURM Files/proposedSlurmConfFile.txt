@@ -1,0 +1,50 @@
+#proposed slurm.conf file changes
+# when modifying this file please run:
+# sudo scontrol reconfigure
+# or
+# sudo systemctl restart slurmctld
+ClusterName=gpugrid
+SlurmctldHost=zeus
+AuthType=auth/munge
+CryptoType=crypto/munge
+MpiDefault=none
+ProctrackType=proctrack/cgroup
+#UPDATED 12_7_26 WITH PROPOSED CHANGES
+TaskPlugin=task/cgroup
+#END OF PROPOSED CHANGES
+ReturnToService=2
+
+# Timers & Scheduling
+SlurmctldTimeout=120
+SlurmdTimeout=300
+SchedulerType=sched/backfill
+SelectType=select/cons_tres
+SelectTypeParameters=CR_Core
+
+# Logging
+SlurmctldLogFile=/var/log/slurm/slurmctld.log
+SlurmdLogFile=/var/log/slurm/slurmd.log
+SlurmUser=slurm
+
+#added on 9/26/26
+StateSaveLocation=/var/spool/slurmctld
+
+# GPU Generic Resource Definition
+GresTypes=gpu
+
+# COMPUTE NODES (Update CPUs and RealMemory based on your 'slurmd -C' output)
+
+NodeName=zeus CPUs=64 Boards=1 SocketsPerBoard=1 CoresPerSocket=32 ThreadsPerCore=2 RealMemory=257132 Gres=gpu:4 
+# does not like the State to be specified on 9/26/26
+# NodeName=zeus CPUs=64 Boards=1 SocketsPerBoard=1 CoresPerSocket=32 ThreadsPerCore=2 RealMemory=257132 Gres=gpu:4  State=UNKNOWN
+#NodeName=zeus CPUs=64 Boards=1 SocketsPerBoard=1 CoresPerSocket=32 ThreadsPerCore=2 RealMemory=257132
+# Example node definition
+#NodeName=localhost CPUs=32 RealMemory=131072 Gres=gpu:4 State=UNKNOWN
+
+# the following worked on 9/26/26 to enable one queue for GPU nodes:
+#PartitionName=gpu_queue Nodes=ALL Default=YES MaxTime=INFINITE State=UP
+# Example CPU partition
+# restricted time run example:
+#PartitionName=gpu_queue Nodes=zeus Default=NO MaxTime=24:00:00 State=UP
+PartitionName=gpu_queue Nodes=zeus Default=NO MaxTime=INFINITE State=UP
+PartitionName=cpu_queue Nodes=zeus Default=YES MaxTime=24:00:00 State=UP
