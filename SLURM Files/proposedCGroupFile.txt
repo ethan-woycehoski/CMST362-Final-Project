@@ -1,0 +1,7 @@
+#proposed cgroup file to be stored as /etc/slurm/cgroup.conf
+
+# SLURM will pick a cgroup version provided by the system
+CgroupPlugin=autodetect
+
+# stops a job from opening GPUs not allocated to it. Will only see allocated card; as device 0.
+ConstrainDevices=yes
