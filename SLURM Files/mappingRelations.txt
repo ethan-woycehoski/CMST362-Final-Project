@@ -1,0 +1,40 @@
+#This file details the mapping relation between SLURM, linux minors, nvidia--smi, and UUIDs
+
+#gres.conf in /etc/slurm/ --> assume that SLURM indexes follow this mapping
+#AutoDetect=nvml
+#NodeName=zeus Name=gpu File=/dev/nvidia[0-3]
+NodeName=zeus Name=gpu File=/dev/nvidia0
+NodeName=zeus Name=gpu File=/dev/nvidia1
+NodeName=zeus Name=gpu File=/dev/nvidia2
+NodeName=zeus Name=gpu File=/dev/nvidia3
+
+#nvidia-smi ordering and relation to UUIDs and PCI bus provided by Dr. Fair
+Mon Nov 30 03:29:23 PM EST 2026
+ 15:29:23 up 94 days, 19:15, 15 users,  load average: 2.48, 2.14, 2.18
+index, uuid, pci.bus_id, name, driver_version, memory.total [MiB]
+0, GPU-ca41ce8f-92c1-5717-e4a4-e23fe8f8f5c8, 00000000:01:00.0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.159.03, 97887 MiB
+1, GPU-4b3c8a19-859f-f959-78a6-d69c57cf8a89, 00000000:21:00.0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.159.03, 97887 MiB
+2, GPU-5c5ad12e-9d1a-8246-a8cf-d63329bc1527, 00000000:C1:00.0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.159.03, 97887 MiB
+3, GPU-d38562cd-7509-28c1-ad5b-c5483faa0ad9, 00000000:F1:00.0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.159.03, 97887 MiB
+
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (UUID: GPU-ca41ce8f-92c1-5717-e4a4-e23fe8f8f5c8)
+GPU 1: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (UUID: GPU-4b3c8a19-859f-f959-78a6-d69c57cf8a89)
+GPU 2: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (UUID: GPU-5c5ad12e-9d1a-8246-a8cf-d63329bc1527)
+GPU 3: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition (UUID: GPU-d38562cd-7509-28c1-ad5b-c5483faa0ad9)
+
+
+#Tying UUID back to linux minors and PCI
+#grep -H -E "GPU UUID|Bus Location|Device Minor" /proc/driver/nvidia/gpus/*/information
+
+/proc/driver/nvidia/gpus/0000:01:00.0/information:GPU UUID: 	 GPU-ca41ce8f-92c1-5717-e4a4-e23fe8f8f5c8
+/proc/driver/nvidia/gpus/0000:01:00.0/information:Bus Location: 	 0000:01:00.0
+/proc/driver/nvidia/gpus/0000:01:00.0/information:Device Minor: 	 1
+/proc/driver/nvidia/gpus/0000:21:00.0/information:GPU UUID: 	 GPU-4b3c8a19-859f-f959-78a6-d69c57cf8a89
+/proc/driver/nvidia/gpus/0000:21:00.0/information:Bus Location: 	 0000:21:00.0
+/proc/driver/nvidia/gpus/0000:21:00.0/information:Device Minor: 	 2
+/proc/driver/nvidia/gpus/0000:c1:00.0/information:GPU UUID: 	 GPU-5c5ad12e-9d1a-8246-a8cf-d63329bc1527
+/proc/driver/nvidia/gpus/0000:c1:00.0/information:Bus Location: 	 0000:c1:00.0
+/proc/driver/nvidia/gpus/0000:c1:00.0/information:Device Minor: 	 3
+/proc/driver/nvidia/gpus/0000:f1:00.0/information:GPU UUID: 	 GPU-d38562cd-7509-28c1-ad5b-c5483faa0ad9
+/proc/driver/nvidia/gpus/0000:f1:00.0/information:Bus Location: 	 0000:f1:00.0
+/proc/driver/nvidia/gpus/0000:f1:00.0/information:Device Minor: 	 0
