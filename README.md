@@ -1,6 +1,8 @@
 # CMST362-Final-Project
 ## This repository contains important files for the CMSC 362 project by Ethan Woycehoski, Megan Seaman, Nevaeh Stiffey. 
 
+### Project Overview
+For our CMSC 362 final project, our team set up and tested an Apache HTTPS reverse proxy for eLabFTW and investigated a Slurm GPU allocation mismatch on IUP’s research cluster.
 
 ### eLabFTW files
 Ethan Woycehoski worked on the eLabFTW HTTPS prototype and access testing. The `eLabFTW Files` directory includes:
