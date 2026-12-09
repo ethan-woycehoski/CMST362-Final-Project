@@ -7,6 +7,7 @@ Ethan Woycehoski worked on the eLabFTW HTTPS prototype and access testing. The `
 
 1. [Investigation log](eLabFTW%20Files/investigation-log.md): How I tested the reverse proxy on AWS, found the existing service on the campus server, and set up Apache to reach it.
 2. [Verification notes](eLabFTW%20Files/verification-notes.md): What worked on the campus network and what still needs to be verified.
+3. [Apache reverse proxy example](eLabFTW%20Files/apache-proxy.example.conf): The main settings I used, with placeholder addresses and certificate paths.
 
 
 ### Included in the SLURM FILES directory are several text files obtained using various linux commands on the Zeus sever.
