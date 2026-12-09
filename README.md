@@ -1,6 +1,14 @@
 # CMST362-Final-Project
 ## This repository contains important files for the CMSC 362 project by Ethan Woycehoski, Megan Seaman, Nevaeh Stiffey. 
 
+
+### eLabFTW files
+Ethan Woycehoski worked on the eLabFTW HTTPS prototype and access testing. The `eLabFTW Files` directory includes:
+
+1. [Investigation log](eLabFTW%20Files/investigation-log.md): How I tested the reverse proxy on AWS, found the existing service on the campus server, and set up Apache to reach it.
+2. [Verification notes](eLabFTW%20Files/verification-notes.md): What worked on the campus network and what still needs to be verified.
+
+
 ### Included in the SLURM FILES directory are several text files obtained using various linux commands on the Zeus sever.
 1. Slurmd and Slurmctld daemon logs from 10/22/26 and job 1521
 2. Current slurm configuration
